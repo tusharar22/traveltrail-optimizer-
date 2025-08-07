@@ -1,0 +1,20 @@
+[
+  {
+    "name": "HotelA",
+    "city": "San Francisco",
+    "price": 120,
+    "loyalty": 0.7
+  },
+  {
+    "name": "HotelB",
+    "city": "San Francisco",
+    "price": 100,
+    "loyalty": 0.6
+  },
+  {
+    "name": "HotelC",
+    "city": "San Francisco",
+    "price": 150,
+    "loyalty": 0.8
+  }
+]

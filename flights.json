@@ -1,0 +1,26 @@
+[
+  {
+    "airline": "AirX",
+    "from": "New York",
+    "to": "San Francisco",
+    "price": 250,
+    "duration": 3.5,
+    "loyalty": 0.6
+  },
+  {
+    "airline": "JetY",
+    "from": "New York",
+    "to": "San Francisco",
+    "price": 180,
+    "duration": 5.0,
+    "loyalty": 0.8
+  },
+  {
+    "airline": "FlyZ",
+    "from": "New York",
+    "to": "San Francisco",
+    "price": 220,
+    "duration": 4.0,
+    "loyalty": 0.7
+  }
+]
